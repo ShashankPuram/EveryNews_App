@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ShashankPuram/EveryNews_App.git/static/css/main.dc4d6ff2.css",
+    "main.js": "/ShashankPuram/EveryNews_App.git/static/js/main.642d5d0f.js",
+    "static/js/453.f59e58e5.chunk.js": "/ShashankPuram/EveryNews_App.git/static/js/453.f59e58e5.chunk.js",
+    "index.html": "/ShashankPuram/EveryNews_App.git/index.html",
+    "main.dc4d6ff2.css.map": "/ShashankPuram/EveryNews_App.git/static/css/main.dc4d6ff2.css.map",
+    "main.642d5d0f.js.map": "/ShashankPuram/EveryNews_App.git/static/js/main.642d5d0f.js.map",
+    "453.f59e58e5.chunk.js.map": "/ShashankPuram/EveryNews_App.git/static/js/453.f59e58e5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.642d5d0f.js"
+  ]
+}
